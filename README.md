@@ -39,7 +39,6 @@ Secure checkout process
 
 # Project Roles and Responsibilities
 
+![My Image](https://github.com/ameskine34/airbnb-clone-project/blob/main/pics/Screenshot%20From%202025-08-21%2014-23-27.png)
 
-n component-based frontend architecture
 
-Learn best practices for web application development
