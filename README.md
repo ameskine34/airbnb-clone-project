@@ -37,10 +37,9 @@ Detailed property viewing
 
 Secure checkout process
 
-User authentication
+# Project Roles and Responsibilities
 
 
-
-Develop skills in component-based frontend architecture
+n component-based frontend architecture
 
 Learn best practices for web application development
